@@ -1,0 +1,41 @@
+{
+  "name": "user-auth-bearer-token",
+  "version": "1.0.0",
+  "description": "User Authentication and Authorization with Bearer Tokens (Node.js, Express, Mongoose, JWT)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "dev:memory": "USE_MEMORY_DB=true nodemon server.js",
+    "start:memory": "USE_MEMORY_DB=true node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "node",
+    "express",
+    "mongoose",
+    "jwt",
+    "authentication",
+    "bearer-token"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.4.0",
+    "express-validator": "^7.2.0",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.6.0",
+    "morgan": "^1.10.0"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^11.1.0",
+    "nodemon": "^3.1.4"
+  }
+}
